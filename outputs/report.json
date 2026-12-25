@@ -1,0 +1,138 @@
+{
+  "project": "TenderLens AI",
+  "data": "SYNTHETIC seeded tender documents and bidder profiles (40 tenders across IT services, construction, medical supplies, logistics; no real tender, buyer, or company)",
+  "seed": 20261225,
+  "tenders": 40,
+  "sector_counts": {
+    "construction": 10,
+    "it_services": 10,
+    "logistics": 10,
+    "medical_supplies": 10
+  },
+  "field_metrics": {
+    "bid_security_pct": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "estimated_value_million": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "min_experience_years": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "min_turnover_million": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "min_past_projects": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "technical_weight_pct": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "financial_weight_pct": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "liquidated_damages_pct_per_day": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "required_documents": {
+      "tp": 285,
+      "fp": 0,
+      "fn": 23,
+      "precision": 1.0,
+      "recall": 0.9253,
+      "f1": 0.9612
+    },
+    "required_certifications": {
+      "tp": 75,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "deadline": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "overall": {
+    "tp": 720,
+    "fp": 0,
+    "fn": 23,
+    "precision": 1.0,
+    "recall": 0.969,
+    "f1": 0.9843
+  },
+  "deadline_exact_match_rate": 1.0,
+  "deadline_exact": 40,
+  "verdict_accuracy": 0.975,
+  "verdict_correct": 39,
+  "verdict_distribution": {
+    "CONDITIONAL": 12,
+    "GO": 6,
+    "NO-GO": 22
+  },
+  "verdict_confusion": {
+    "CONDITIONAL->CONDITIONAL": 12,
+    "CONDITIONAL->GO": 1,
+    "GO->GO": 5,
+    "NO-GO->NO-GO": 22
+  },
+  "mean_risk_by_verdict": {
+    "CONDITIONAL": 8.1,
+    "GO": 0.0,
+    "NO-GO": 63.8
+  },
+  "gaps_caught": {
+    "hard_gap": 45,
+    "document_gap": 60,
+    "verify": 10
+  },
+  "extraction_ms_per_document": 4.087,
+  "sample_tender_id": "SYN-MED-1003",
+  "sample_recommendation": "CONDITIONAL"
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>TenderLens AI — bid compliance dashboard</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0f172a;color:#e5e7eb;
+margin:0;padding:28px}
+h1{margin:0 0 4px} .sub{color:#94a3b8;margin-bottom:20px}
+.banner{background:#d97706;color:#fff;
+border-radius:12px;padding:16px 20px;font-size:20px;font-weight:700;
+margin-bottom:18px}
+.cards{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.card{background:#1e293b;border-radius:12px;padding:14px 18px;
+display:flex;flex-direction:column}
+.card b{font-size:24px} .card span{color:#94a3b8;font-size:13px}
+table{border-collapse:collapse;width:100%;background:#111827}
+th,td{border:1px solid #334155;padding:8px 10px;text-align:left;
+vertical-align:top;font-size:14px}
+.badge{color:#fff;border-radius:999px;padding:2px 10px;font-weight:700;
+font-size:12px}
+.evidence{color:#cbd5e1;font-style:italic}
+section.panel{background:#111827;border:1px solid #334155;
+border-radius:12px;padding:16px 20px;margin-top:18px}
+</style></head><body>
+<h1>TenderLens AI — bid compliance matrix</h1>
+<p class="sub">Tender text in &rarr; PASS / GAP / VERIFY matrix out.
+Sample below is <b>synthetic</b> (seeded, no real tender or company).
+Bidder: Synthetic Bidder 04 (Pvt) Ltd &middot;
+deadline 2027-02-21
+(58 days) &middot;
+estimated value PKR
+40.0 million &middot;
+bid security 2.5%</p>
+<div class="banner">CONDITIONAL — disqualification-risk score
+11.2 / 100
+(PASS 12 &middot;
+GAP 2 &middot;
+VERIFY 2)</div>
+<section class='cards'><div class='card'><b>0.984</b><span>extraction F1 (synthetic)</span></div><div class='card'><b>100.0%</b><span>deadline exact-match</span></div><div class='card'><b>97.5%</b><span>verdict accuracy</span></div><div class='card'><b>4.09 ms</b><span>per document</span></div></section>
+<table><thead><tr><th>Requirement</th><th>Required</th><th>Bidder</th>
+<th>Status</th><th>Evidence from tender text</th></tr></thead>
+<tbody><tr><td>Minimum experience (years)</td><td>7</td><td>10</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Firms with less than 7 years of experience in similar work are not eligible.</td></tr><tr><td>Minimum annual turnover (million)</td><td>10.0</td><td>260.0</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Firms must demonstrate annual turnover not less than Rs 10 million.</td></tr><tr><td>Similar completed projects</td><td>1</td><td>5</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Minimum 1 similar completed projects are required.</td></tr><tr><td>Certification: DRAP licence</td><td>DRAP licence</td><td>DRAP licence</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified.</td></tr><tr><td>Certification: ISO 13485</td><td>ISO 13485</td><td>ISO 13485</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified.</td></tr><tr><td>Certification: ISO 9001</td><td>ISO 9001</td><td>ISO 9001</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified.</td></tr><tr><td>Document: affidavit</td><td>affidavit</td><td>on hand</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Non-blacklisting affidavit</td></tr><tr><td>Document: bank statement</td><td>bank statement</td><td>on hand</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Bank statement for the last six months</td></tr><tr><td>Document: bid security instrument</td><td>bid security instrument</td><td>missing</td><td><span class='badge' style='background:#dc2626'>GAP</span></td><td class='evidence'>Bid security in the form of a CDR</td></tr><tr><td>Document: company profile</td><td>company profile</td><td>missing</td><td><span class='badge' style='background:#dc2626'>GAP</span></td><td class='evidence'>Firm profile</td></tr><tr><td>Document: financial proposal</td><td>financial proposal</td><td>on hand</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Financial proposal in a separate sealed envelope</td></tr><tr><td>Document: product registration certificates</td><td>product registration certificates</td><td>on hand</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Product registration certificates</td></tr><tr><td>Document: tax registration certificate</td><td>tax registration certificate</td><td>on hand</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Tax registration certificate (NTN)</td></tr><tr><td>Document: technical proposal</td><td>technical proposal</td><td>on hand</td><td><span class='badge' style='background:#16a34a'>PASS</span></td><td class='evidence'>Technical proposal in a sealed envelope</td></tr><tr><td>Bid security instrument</td><td>2.5% of estimated value</td><td>PKR 1 million to arrange</td><td><span class='badge' style='background:#d97706'>VERIFY</span></td><td class='evidence'>Bid security equal to 2.5% of the estimated value must accompany each bid.</td></tr><tr><td>Liquidated damages exposure</td><td>0.2%/day</td><td>delivery risk</td><td><span class='badge' style='background:#d97706'>VERIFY</span></td><td class='evidence'>Delay penalty: 0.2% per day of the contract price, up to a maximum of 10%.</td></tr></tbody></table>
+<section class="panel"><h2>Missing documents</h2><ul><li>bid security instrument — 58 day(s) to deadline, low urgency</li><li>company profile — 58 day(s) to deadline, low urgency</li></ul>
+<h2>Why this recommendation</h2><ul><li>2 missing document(s) with 58 day(s) to deadline (low urgency) — caught now, still fixable</li></ul></section>
+</body></html>

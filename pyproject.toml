@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tenderlens-ai"
+version = "1.0.0"
+description = "Document AI for SME bidders: tender/RFP text in, bid compliance matrix out — transparent requirement extraction (deadlines, bid security, eligibility, documents, certifications), PASS/GAP/VERIFY vs bidder profile, disqualification-risk score and go/no-go, with a stdlib web dashboard + JSON API (synthetic-data evaluation)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+dependencies = ["Pillow>=10.0"]
+
+[project.scripts]
+tenderlens = "tenderlens.cli:main"
+
+[tool.setuptools]
+packages = ["tenderlens"]

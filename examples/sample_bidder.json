@@ -1,0 +1,26 @@
+{
+  "name": "Synthetic Bidder 04 (Pvt) Ltd",
+  "sector": "medical_supplies",
+  "years_experience": 10,
+  "annual_turnover_million": 260.0,
+  "past_similar_projects": 5,
+  "certifications": [
+    "DRAP licence",
+    "ISO 13485",
+    "ISO 39001",
+    "ISO 9001"
+  ],
+  "documents_on_hand": [
+    "affidavit",
+    "audited financial statements",
+    "bank statement",
+    "financial proposal",
+    "manufacturer authorization letter",
+    "product registration certificates",
+    "tax registration certificate",
+    "technical proposal",
+    "vehicle registration documents"
+  ],
+  "turnover_verified": true,
+  "certifications_verified": true
+}

@@ -1,0 +1,219 @@
+{
+  "tender_id": "SYN-MED-1003",
+  "sector": "medical_supplies",
+  "requirements": {
+    "deadline": "2027-02-21",
+    "currency": "PKR",
+    "estimated_value_million": 40.0,
+    "bid_security_pct": 2.5,
+    "min_experience_years": 7,
+    "min_turnover_million": 10.0,
+    "min_past_projects": 1,
+    "required_documents": [
+      "affidavit",
+      "bank statement",
+      "bid security instrument",
+      "company profile",
+      "financial proposal",
+      "product registration certificates",
+      "tax registration certificate",
+      "technical proposal"
+    ],
+    "required_certifications": [
+      "DRAP licence",
+      "ISO 13485",
+      "ISO 9001"
+    ],
+    "technical_weight_pct": 70,
+    "financial_weight_pct": 30,
+    "liquidated_damages_pct_per_day": 0.2,
+    "evidence": {
+      "deadline": "Last date for bid submission: 21/02/2027.",
+      "estimated_value_million": "Estimated value: Rs 40 million.",
+      "bid_security_pct": "Bid security equal to 2.5% of the estimated value must accompany each bid.",
+      "min_experience_years": "Firms with less than 7 years of experience in similar work are not eligible.",
+      "min_turnover_million": "Firms must demonstrate annual turnover not less than Rs 10 million.",
+      "min_past_projects": "Minimum 1 similar completed projects are required.",
+      "technical_weight_pct": "Technical proposals carry 70% weightage and financial proposals 30% in the final evaluation.",
+      "liquidated_damages_pct_per_day": "Delay penalty: 0.2% per day of the contract price, up to a maximum of 10%.",
+      "required_documents": {
+        "company profile": "Firm profile",
+        "tax registration certificate": "Tax registration certificate (NTN)",
+        "bank statement": "Bank statement for the last six months",
+        "technical proposal": "Technical proposal in a sealed envelope",
+        "financial proposal": "Financial proposal in a separate sealed envelope",
+        "product registration certificates": "Product registration certificates",
+        "affidavit": "Non-blacklisting affidavit",
+        "bid security instrument": "Bid security in the form of a CDR"
+      },
+      "required_certifications": {
+        "ISO 9001": "The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified.",
+        "ISO 13485": "The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified.",
+        "DRAP licence": "The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified."
+      }
+    }
+  },
+  "compliance": {
+    "bidder": "Synthetic Bidder 04 (Pvt) Ltd",
+    "deadline": "2027-02-21",
+    "days_to_deadline": 58,
+    "matrix": [
+      {
+        "requirement": "Minimum experience (years)",
+        "required": 7,
+        "bidder": 10,
+        "status": "PASS",
+        "evidence": "Firms with less than 7 years of experience in similar work are not eligible.",
+        "note": "10 years >= 7 years"
+      },
+      {
+        "requirement": "Minimum annual turnover (million)",
+        "required": 10.0,
+        "bidder": 260.0,
+        "status": "PASS",
+        "evidence": "Firms must demonstrate annual turnover not less than Rs 10 million.",
+        "note": "260m >= 10m"
+      },
+      {
+        "requirement": "Similar completed projects",
+        "required": 1,
+        "bidder": 5,
+        "status": "PASS",
+        "evidence": "Minimum 1 similar completed projects are required.",
+        "note": "5 projects >= 1 projects"
+      },
+      {
+        "requirement": "Certification: DRAP licence",
+        "required": "DRAP licence",
+        "bidder": "DRAP licence",
+        "status": "PASS",
+        "evidence": "The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified.",
+        "note": "held"
+      },
+      {
+        "requirement": "Certification: ISO 13485",
+        "required": "ISO 13485",
+        "bidder": "ISO 13485",
+        "status": "PASS",
+        "evidence": "The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified.",
+        "note": "held"
+      },
+      {
+        "requirement": "Certification: ISO 9001",
+        "required": "ISO 9001",
+        "bidder": "ISO 9001",
+        "status": "PASS",
+        "evidence": "The bidder must hold valid DRAP licence and ISO 13485 certification and ISO 9001:2015 certified.",
+        "note": "held"
+      },
+      {
+        "requirement": "Document: affidavit",
+        "required": "affidavit",
+        "bidder": "on hand",
+        "status": "PASS",
+        "evidence": "Non-blacklisting affidavit",
+        "note": ""
+      },
+      {
+        "requirement": "Document: bank statement",
+        "required": "bank statement",
+        "bidder": "on hand",
+        "status": "PASS",
+        "evidence": "Bank statement for the last six months",
+        "note": ""
+      },
+      {
+        "requirement": "Document: bid security instrument",
+        "required": "bid security instrument",
+        "bidder": "missing",
+        "status": "GAP",
+        "evidence": "Bid security in the form of a CDR",
+        "note": "prepare before deadline (low urgency)"
+      },
+      {
+        "requirement": "Document: company profile",
+        "required": "company profile",
+        "bidder": "missing",
+        "status": "GAP",
+        "evidence": "Firm profile",
+        "note": "prepare before deadline (low urgency)"
+      },
+      {
+        "requirement": "Document: financial proposal",
+        "required": "financial proposal",
+        "bidder": "on hand",
+        "status": "PASS",
+        "evidence": "Financial proposal in a separate sealed envelope",
+        "note": ""
+      },
+      {
+        "requirement": "Document: product registration certificates",
+        "required": "product registration certificates",
+        "bidder": "on hand",
+        "status": "PASS",
+        "evidence": "Product registration certificates",
+        "note": ""
+      },
+      {
+        "requirement": "Document: tax registration certificate",
+        "required": "tax registration certificate",
+        "bidder": "on hand",
+        "status": "PASS",
+        "evidence": "Tax registration certificate (NTN)",
+        "note": ""
+      },
+      {
+        "requirement": "Document: technical proposal",
+        "required": "technical proposal",
+        "bidder": "on hand",
+        "status": "PASS",
+        "evidence": "Technical proposal in a sealed envelope",
+        "note": ""
+      },
+      {
+        "requirement": "Bid security instrument",
+        "required": "2.5% of estimated value",
+        "bidder": "PKR 1 million to arrange",
+        "status": "VERIFY",
+        "evidence": "Bid security equal to 2.5% of the estimated value must accompany each bid.",
+        "note": "confirm bank can issue CDR/guarantee before deadline"
+      },
+      {
+        "requirement": "Liquidated damages exposure",
+        "required": "0.2%/day",
+        "bidder": "delivery risk",
+        "status": "VERIFY",
+        "evidence": "Delay penalty: 0.2% per day of the contract price, up to a maximum of 10%.",
+        "note": "price delay risk into the bid"
+      }
+    ],
+    "counts": {
+      "PASS": 12,
+      "GAP": 2,
+      "hard_gap": 0,
+      "document_gap": 2,
+      "VERIFY": 2,
+      "verify_actionable": 0
+    },
+    "missing_documents": [
+      {
+        "document": "bid security instrument",
+        "days_to_deadline": 58,
+        "urgency": "low",
+        "evidence": "Bid security in the form of a CDR"
+      },
+      {
+        "document": "company profile",
+        "days_to_deadline": 58,
+        "urgency": "low",
+        "evidence": "Firm profile"
+      }
+    ],
+    "bid_security_amount_million": 1.0,
+    "disqualification_risk_score": 11.2,
+    "recommendation": "CONDITIONAL",
+    "reasons": [
+      "2 missing document(s) with 58 day(s) to deadline (low urgency) \u2014 caught now, still fixable"
+    ]
+  }
+}
